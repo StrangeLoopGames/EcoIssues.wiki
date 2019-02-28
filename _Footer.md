@@ -1,4 +1,2 @@
-***
-
-Create new Issue: https://github.com/StrangeLoopGames/EcoIssues/wiki/_new<br>
-Contact us on Discord: https://discord.gg/Eco
+Have questions? Contact us on Discord: https://discord.gg/Eco<br>
+Need to Create a new issue? Go here: https://github.com/StrangeLoopGames/EcoIssues/wiki/_new<br>
