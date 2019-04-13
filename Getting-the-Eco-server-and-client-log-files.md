@@ -11,8 +11,10 @@ Go to the "Local files" tab, and click "Browse local files..."
 
 1c. Drag the latest file into the Github issue text box.
 
-### 1. To find the client log:
+### 2. To find the client log:
 
-Open the folder %your user folder%\AppData\LocalLow\Strange Loop Games\Eco.
+2a. Open an explorer window
 
-There you will need a file output_log.txt
+2b. Paste this into the address bar: %LOCALAPPDATA%Low/Strange Loop Games/Eco and press enter
+
+2c. Drag "output_log.txt" into the issue text box to upload to github
