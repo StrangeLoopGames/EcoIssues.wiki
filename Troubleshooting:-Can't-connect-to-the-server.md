@@ -4,4 +4,13 @@ Usually you can't connect to your local server if it was crashed during startup.
 
 You can find more details how to get logs [here](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-server-and-client-log-files).
 
+# Can't connect to a remote server
 
+Please create an issue on GitHub with following information:
+
+1. Server connection information (Name/ID/IP:Port)
+2. Way how you do connect to it (Continue/Server browser list/Recent/Favorite/Direct connect)
+3. Do you have problem with specific server or it happens to every server?
+4. Do you know if other users of this server experiences same issue?
+5. Attach your [client log file](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-game-log-file)
+6. (Advanced) Do you have external IP and does server has external IP address?
