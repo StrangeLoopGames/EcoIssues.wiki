@@ -13,4 +13,5 @@ Please create an issue on GitHub with following information:
 3. Do you have problem with specific server or it happens to every server?
 4. Do you know if other users of this server experiences same issue?
 5. Attach your [client log file](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-game-log-file)
-6. (Advanced) Do you have external IP and does server has external IP address?
+6. Which kind of connection are you using? (LAN, WI-FI, Mobile Internet etc)
+7. (Advanced) Do you have external IP and does server has external IP address?
