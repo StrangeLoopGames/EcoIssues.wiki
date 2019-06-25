@@ -17,4 +17,6 @@ Go to the "Local files" tab, and click "Browse local files..."
 
 2b. Paste this into the address bar: %LOCALAPPDATA%Low/Strange Loop Games/Eco and press enter
 
-2c. Drag "output_log.txt" into the issue text box to upload to github
+2c. Since 0.8.2.0: Drag "Player.log" and "Player-prev.log" into the issue text box to upload to github
+
+Before 0.8.2.0: Drag "output_log.txt" into the issue text box to upload to github
