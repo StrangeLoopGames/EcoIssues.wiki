@@ -10,6 +10,6 @@ Right click on "Eco" and select "Properties". Go to the "Local files" tab, and c
 
 3. Open the Storage folder
 
-4. Copy Game.eco to your cloud provider. You do not need to upload Game.db unless you were asked to include it.
+4. Copy Game.eco (in singleplayer: "yourServerName".eco) to your cloud provider. You do not need to upload Game.db unless you were asked to include it.
 
 5. Paste the link in the github issue, or email the link.
