@@ -10,10 +10,10 @@ While Linux is not officially supported, issues should be reported
 
 Reported working configurations:
 
-| OS Version                         | packages                                       |
-| ---------------------------------- | ---------------------------------------------- |
-| Ubuntu 18.04.2 LTS (Bionic Beaver) | mono-complete 4.6.2.7 (default)                |
-| Docker mono 5.14                   | mono-runtime 5.14.0.177, mono-devel 5.14.0.177, ca-certificates-mono 5.14.0.177 |
+| OS Version                         | Packages                                       | Status  |
+| ---------------------------------- | ---------------------------------------------- |-------- |
+| Ubuntu 18.04.2 LTS (Bionic Beaver) | mono-complete 4.6.2.7 (default)                | Working |
+| Docker (mono:5.14)                 | mono-runtime 5.14.0.177<br> mono-devel 5.14.0.177<br> ca-certificates-mono 5.14.0.177 | Working |
 
 ## Docker
 You can download a docker image of the server using the command:
