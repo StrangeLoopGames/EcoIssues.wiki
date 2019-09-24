@@ -27,3 +27,4 @@ See https://hub.docker.com/r/strangeloopgames/eco-game-server for more details.
 * If you get authentication errors
     * Make sure `ca-certificates-mono` is installed
     * Run `cert-sync` as in https://www.mono-project.com/docs/about-mono/releases/3.12.0/#cert-sync
+    * For more detail see https://www.mono-project.com/docs/faq/security/
