@@ -20,3 +20,10 @@ You can download a docker image of the server using the command:
 `docker pull strangeloopgames/eco-game-server`
 
 See https://hub.docker.com/r/strangeloopgames/eco-game-server for more details.
+
+## Trouble shooting
+* For errors involving the UI, you can run the server with the `-nogui` command line option.
+* If running install.sh doesn't work, please create an issue with your OS and details of the run.
+* If you get authentication errors
+    * Make sure `ca-certificates-mono` is installed
+    * Run `cert-sync` as in https://www.mono-project.com/docs/about-mono/releases/3.12.0/#cert-sync
