@@ -3,9 +3,9 @@ While Linux is not officially supported, issues should be reported
 
 ## Installing
 
-(Experimental) To install required packages, run `./install.sh` in the server directory (v0.8.3.0+)
+To install required packages, run `./install.sh` in the server directory (v0.8.3.0+)
 
-(Experimental) To run the server, run `./EcoServer.sh` or `./EcoServer32.sh` (v0.8.3.0+)
+To run the server, run `./EcoServer.sh` or `./EcoServer32.sh` (v0.8.3.0+)
 
 
 Reported working configurations:
