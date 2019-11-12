@@ -1,5 +1,5 @@
 
-While Linux is not officially supported, issues should be reported
+While Linux is not officially supported, issues should still be reported and we will get to them when possible.
 
 ## Installing
 
@@ -14,6 +14,7 @@ Reported working configurations:
 | ---------------------------------- | ---------------------------------------------- |-------- |
 | Ubuntu 18.04.2 LTS (Bionic Beaver) | mono-complete 4.6.2.7 (default)                | Working |
 | Docker (mono:5.14)                 | mono-runtime 5.14.0.177<br> mono-devel 5.14.0.177<br> ca-certificates-mono 5.14.0.177 | Working |
+| Linux Mint 19.2                    | 6.4.0.198                                      | Not working |
 
 ## Docker
 You can download a docker image of the server using the command:
