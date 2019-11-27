@@ -7,6 +7,7 @@ To install required packages, run `./install.sh` in the server directory (v0.8.3
 
 To run the server, run `./EcoServer.sh` or `./EcoServer32.sh` (v0.8.3.0+)
 
+> Note: Due to a breaking change in Mono 6, it is not supported.
 
 Reported working configurations:
 
