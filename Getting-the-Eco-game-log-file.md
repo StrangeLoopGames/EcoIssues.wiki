@@ -1,4 +1,4 @@
-1. Open an explorer window
+1. Open a windows explorer window (Win+E)
 
 2. Paste this into the address bar: `%LOCALAPPDATA%Low/Strange Loop Games/Eco` and press enter
 
