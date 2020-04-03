@@ -22,3 +22,5 @@ To fix this you need to reset cert cache (in elevated prompt):
 
 1. certutil -setreg chain\ChainCacheResyncFiletime @now
 2. certutil -urlcache * delete
+
+You can find more details [here](https://github.com/StrangeLoopGames/EcoIssues/issues/15417).
