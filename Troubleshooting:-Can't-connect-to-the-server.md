@@ -6,6 +6,42 @@ You can find more details how to get logs [here](https://github.com/StrangeLoopG
 
 # Can't connect to a remote server
 
+## Router may recognize Eco traffic as DDoS or drop packets for other reasons
+
+Reported in https://github.com/StrangeLoopGames/EcoIssues/issues/15252
+
+### Symptoms
+
+1. You have a router.
+2. You disconnected from the server after 5-20 seconds.
+
+### How to check
+
+1. Try to connect directly without the router. If you able to connect without the router then you probably have this issue.
+2. If you don't have a router or direct connect doesn't help then probably same thing happens for your provider. Try to contact the provider for troubleshooting.
+
+### Steps to fix
+
+1. Try to manually reboot the router.
+
+## IP address of the server blocked by RosKomNadzor (in Russia).
+
+### Symptoms
+
+1. You can't connect only to specific server(s) with remote IP address (you can ask admin for this info).
+
+### How to check
+
+1. Check https://eais.rkn.gov.ru/ for a server IP address (you can find it in [Player.log](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-game-log-file)).
+2. Try to connect with VPN.
+
+### Steps to fix
+
+1. You can use VPN.
+2. You can ask the admin to move the server to another IP address (or try to solve it with RosKomNadzor).
+
+## Nothing helped
+
 Please create an issue on GitHub with following information:
 
 1. Server connection information (Name/ID/IP:Port)
