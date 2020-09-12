@@ -9,6 +9,8 @@ Install `libc6-dev` and `libgdiplus` packages
 
 This will be provided in a `install.sh` script in a hotfix (0.9.0.2)
 
+> NOTE: If you downloaded the server as a zip file, you will need to make the server executable: `sudo chmod +x ./EcoServer`
+
 To run the server, run `./EcoServer`
 
 ## Docker
