@@ -1,6 +1,3 @@
-### DISCLAIMER LINUX IS NOT SUPPORTED!
-While Linux is not officially supported, issues should still be reported and we will get to them when possible.
-
 ## Installing
 
 The Eco Server is now packaged up so as to not require dotnet or mono to be installed.
