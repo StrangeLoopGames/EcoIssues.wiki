@@ -1,5 +1,5 @@
-### DISCLAIMER LINUX IS NOT SUPPORTED!
-While Linux is not officially supported, issues should still be reported and we will get to them when possible.
+### DISCLAIMER: LINUX SERVERS ON VERSIONS BELOW 9.0 ARE NOT SUPPORTED!
+While this is not officially supported, issues should still be reported and we will get to them when possible.
 
 ## Installing
 
