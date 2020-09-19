@@ -1,5 +1,4 @@
 # Server doesn't start
-> When: server window disappears immediately after launching, you see System.BadImageFormatException
 
 * Try opening `%TEMP%\.net\` in windows explorer, and delete the `EcoServer` and `EcoServer32` folders
 * Install latest Visual C++ runtime: https://aka.ms/vs/16/release/vc_redist.x64.exe 
