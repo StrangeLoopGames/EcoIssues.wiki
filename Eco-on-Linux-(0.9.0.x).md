@@ -1,4 +1,12 @@
 
+# Requirements
+* Ubuntu 16.04 and Ubuntu 18.04
+* Processor using x64 architecture with SSE2 instruction set support.
+* Gnome desktop environment running on top of X11 windowing system
+* Other configuration and user environment as provided stock with the supported distribution (such as Kernel or Compositor)
+* Nvidia and AMD GPUs using Nvidia official proprietary graphics driver or AMD Mesa graphics driver.
+(From https://docs.unity3d.com/Manual/system-requirements.html#desktop)
+
 It is recommended to update your graphics driver to the latest available:
 
 | GPU    | URL                                                                                 |
