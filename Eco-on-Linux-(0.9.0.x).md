@@ -18,3 +18,7 @@ It is recommended to update your graphics driver to the latest available:
 | Intel  | https://www.intel.com.au/content/www/au/en/support/articles/000005520/graphics.html |
 
 Also make sure your Vulkan packages are up to date, see https://linuxconfig.org/install-and-test-vulkan-on-linux
+
+# Hosting a local world
+If you wish to host a world locally you will need to install the prerequisites for the server: 
+https://github.com/StrangeLoopGames/EcoIssues/wiki/EcoServer-on-Linux-(0.9.0.x)
