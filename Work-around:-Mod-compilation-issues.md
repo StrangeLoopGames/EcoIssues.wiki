@@ -6,6 +6,7 @@ This issue occurs when there is an update but steam doesn't remove old files fro
 # Symptoms
 * Unable to launch a local game
 * Server logs such as: `[17:45:12.615] [13] [ Info] [Eco] Method 'get_SpeciesName' in type 'Eco.Mods.TechTree.AcornItem' from assembly 'Eco.Mods, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' does not have an implementation.`
+* Mods failing to compile: `[02:10:27] Mods recompiled with errors.`
 
 # Work around
 ## Steam
