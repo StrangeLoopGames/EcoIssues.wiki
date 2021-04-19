@@ -2,11 +2,12 @@
 # Requirements
 * Ubuntu 16.04 and Ubuntu 18.04
 * Processor using x64 architecture with SSE2 instruction set support.
-* Gnome desktop environment running on top of X11 windowing system
+* Gnome desktop environment running on top of X11 windowing system (A user reported that gtk [Gimp Toolkit] is sufficient and Gnome is not required)
 * Other configuration and user environment as provided stock with the supported distribution (such as Kernel or Compositor)
 * Nvidia and AMD GPUs using Nvidia official proprietary graphics driver or AMD Mesa graphics driver.
 
 (From https://docs.unity3d.com/Manual/system-requirements.html#desktop)
+Note: A user reported in #21410 that only gtk [Gimp Toolkit] is required, not the whole Gnome desktop environment.
 
 # Graphics drivers
 It is recommended to update your graphics driver to the latest available:
