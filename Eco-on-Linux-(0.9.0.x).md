@@ -7,6 +7,7 @@
 * Nvidia and AMD GPUs using Nvidia official proprietary graphics driver or AMD Mesa graphics driver.
 
 (From https://docs.unity3d.com/Manual/system-requirements.html#desktop)
+
 Note: A user reported in [#21410](https://github.com/StrangeLoopGames/EcoIssues/issues/21410) that only gtk [Gimp Toolkit] is required, not the whole Gnome desktop environment.
 
 # Graphics drivers
