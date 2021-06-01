@@ -1,6 +1,6 @@
 There few command line arguments you can pass to EcoServer.exe in addition to server configs:
 
-h3. Storage related arguments
+# Storage related arguments
 
 In braces specified environment variable which may be used instead of command line argument
 
