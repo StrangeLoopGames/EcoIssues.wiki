@@ -1,6 +1,6 @@
 > Note: While the game save doesn't contain person info, it does contain the entire chat log. If you are uncomfortable uploading your save to github, you will need to upload it somewhere private and ask the developer for an email to send the link to.
 
-1. You will need an account with a cloud stprage provider, to upload your save. Some providers that provide free accounts are: [OneDrive](https://onedrive.live.com/), [Google Drive](https://www.google.com/drive/), and [Dropbox](https://www.dropbox.com/individual)
+1. You will need an account with a cloud storage provider, to upload your save. Some providers that provide free accounts are: [OneDrive](https://onedrive.live.com/), [Google Drive](https://www.google.com/drive/), and [Dropbox](https://www.dropbox.com/individual)
 
 2. Locate the server folder
 
