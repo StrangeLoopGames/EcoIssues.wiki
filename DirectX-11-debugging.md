@@ -2,7 +2,7 @@
 
 1. Install Graphics Tools optional Windows feature
 ![Add Graphics Tools](https://cdn.discordapp.com/attachments/514808691577454602/883341738897440808/unknown.png)
-2. Run dxcp1
+2. Run dxcpl
 ![dxcp1 app](https://cdn.discordapp.com/attachments/514808691577454602/883342029889880094/unknown.png)
 3. Click Edit list, Add Eco.exe to the list
 ![Add Eco.exe](https://cdn.discordapp.com/attachments/514808691577454602/883342938090930256/unknown.png)
