@@ -31,3 +31,10 @@
 
 1. When you are done send the log file to the developers.
 
+## To disable
+
+1. Press the windows key type in "dxcpl" and press enter<br>
+
+1. Edit list, remove eco from list and click ok.
+
+1. Click ok.
