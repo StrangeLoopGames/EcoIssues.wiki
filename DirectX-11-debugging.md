@@ -1,23 +1,33 @@
 # User side
 
-1. Install Graphics Tools optional Windows feature
+1. Install Graphics Tools optional Windows feature<br>
 ![Add Graphics Tools](https://cdn.discordapp.com/attachments/514808691577454602/883341738897440808/unknown.png)
-2. Run dxcpl
+
+1. Press the windows key type in "dxcpl" and press enter<br>
 ![dxcp1 app](https://cdn.discordapp.com/attachments/514808691577454602/883342029889880094/unknown.png)
-3. Click Edit list, Add Eco.exe to the list
+
+1. Click Edit list, Add Eco.exe to the list<br>
 ![Add Eco.exe](https://cdn.discordapp.com/attachments/514808691577454602/883342938090930256/unknown.png)
-4. Choose "Force on" for Debug Layer
-![Force on](https://cdn.discordapp.com/attachments/514808691577454602/883343024262881290/unknown.png)
-5. Hit ok
-6. Download DebugView application: https://docs.microsoft.com/en-us/sysinternals/downloads/debugview
-7. Extract to any folder and run dbgview.exe
-8. Select "Log to File..."
+
+1. Choose "Force on" for Debug Layer, and tick "Warnings" under "Message settings" -> "Mute severity" <br>
+![Dbgview settings](https://cdn.discordapp.com/attachments/514808691577454602/883346886143139910/unknown.png)
+
+1. Hit ok
+
+1. Download DebugView application: https://docs.microsoft.com/en-us/sysinternals/downloads/debugview
+
+1. Extract to any folder and run dbgview.exe
+
+1. Select "Log to File..."<br>
 ![Dbgview log to file](https://cdn.discordapp.com/attachments/514808691577454602/883345732176871444/unknown.png)
-9. Select location, can just save to desktop
+
+1. Select location, can just save to desktop<br>
 ![Dbgview logs location](https://cdn.discordapp.com/attachments/514808691577454602/883345904420139058/unknown.png)
-10. Click Capture Events in Capture menu
+
+1. Click Capture Events in Capture menu<br>
 ![Dbgview Capture events](https://cdn.discordapp.com/attachments/514808691577454602/883346122142257152/unknown.png)
-11. Run game
-12. It will produce lot of log spam, so if it is too big then you can choose to mute warnings
-![Dbgview Mute Warnings](https://cdn.discordapp.com/attachments/514808691577454602/883346886143139910/unknown.png)
-13. When you done send logs to devs.
+
+1. Run game and try to reproduce issue
+
+1. When you are done send the log file to the developers.
+
