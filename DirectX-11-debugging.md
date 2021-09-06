@@ -1,4 +1,4 @@
-# Enable debugging
+# Set up instructions
 
 1. Install Graphics Tools optional Windows feature<br>
 ![Add Graphics Tools](https://cdn.discordapp.com/attachments/514808691577454602/883341738897440808/unknown.png)
