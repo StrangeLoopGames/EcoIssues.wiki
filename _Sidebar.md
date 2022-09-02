@@ -1,12 +1,14 @@
 * [Home](https://github.com/StrangeLoopGames/EcoIssues/wiki)
 
-Creating issues
-* [Creating a new issue](https://github.com/StrangeLoopGames/EcoIssues/wiki/Creating-a-new-issue)
-* [DirectX 11 debugging](https://github.com/StrangeLoopGames/EcoIssues/wiki/DirectX-11-debugging)
+Running the game
 * [Eco on Linux (0.9.0.x)](https://github.com/StrangeLoopGames/EcoIssues/wiki/Eco-on-Linux-(0.9.0.x))
 * [EcoServer on Linux (0.8.3.x)](https://github.com/StrangeLoopGames/EcoIssues/wiki/EcoServer-on-Linux-(0.8.3.x))
 * [EcoServer on Linux (0.9.0.x)](https://github.com/StrangeLoopGames/EcoIssues/wiki/EcoServer-on-Linux-(0.9.0.x))
 * [EcoServer: Command Line Interface (WIP)](https://github.com/StrangeLoopGames/EcoIssues/wiki/EcoServer:-Command-Line-Interface-(WIP))
+
+Creating issues
+* [Creating a new issue](https://github.com/StrangeLoopGames/EcoIssues/wiki/Creating-a-new-issue)
+* [DirectX 11 debugging](https://github.com/StrangeLoopGames/EcoIssues/wiki/DirectX-11-debugging)
 * [Getting the Eco game log file](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-game-log-file)
 * [Getting the Eco game settings from the registry](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-game-settings-from-the-registry)
 * [Getting the Eco server and client log files for local world](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-server-and-client-log-files-for-local-world)
