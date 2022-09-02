@@ -24,4 +24,4 @@ Troubleshooting
 * [Uploading a world save](https://github.com/StrangeLoopGames/EcoIssues/wiki/Uploading-a-world-save)
 * [Work around: Converting world to new format crashing in 0.8.0.4](https://github.com/StrangeLoopGames/EcoIssues/wiki/Work-around:-Converting-world-to-new-format-crashing-in-0.8.0.4)
 * [Work around: Mod compilation issues](https://github.com/StrangeLoopGames/EcoIssues/wiki/Work-around:-Mod-compilation-issues)
-* [Capturing graphical errors]
+* [[Capturing graphical errors]]
