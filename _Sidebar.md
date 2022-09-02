@@ -1,4 +1,6 @@
 * [Home](https://github.com/StrangeLoopGames/EcoIssues/wiki)
+
+Creating issues
 * [Creating a new issue](https://github.com/StrangeLoopGames/EcoIssues/wiki/Creating-a-new-issue)
 * [DirectX 11 debugging](https://github.com/StrangeLoopGames/EcoIssues/wiki/DirectX-11-debugging)
 * [Eco on Linux (0.9.0.x)](https://github.com/StrangeLoopGames/EcoIssues/wiki/Eco-on-Linux-(0.9.0.x))
@@ -8,6 +10,8 @@
 * [Getting the Eco game log file](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-game-log-file)
 * [Getting the Eco game settings from the registry](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-game-settings-from-the-registry)
 * [Getting the Eco server and client log files for local world](https://github.com/StrangeLoopGames/EcoIssues/wiki/Getting-the-Eco-server-and-client-log-files-for-local-world)
+
+Troubleshooting
 * [Tech Issue UI gets broken until game crashes in Main Menu](https://github.com/StrangeLoopGames/EcoIssues/wiki/Tech-Issue---UI-gets-broken-until-game-crashes-in-Main-Menu)
 * [The Application "Eco" can't be opened on macOS](https://github.com/StrangeLoopGames/EcoIssues/wiki/The-Application-%22Eco%22-can't-be-opened-on-macOS)
 * [Troubleshooting Eco](https://github.com/StrangeLoopGames/EcoIssues/wiki/Troubleshooting-Eco)
