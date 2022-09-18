@@ -1,9 +1,9 @@
 
 # Windows (32 or 64 bit)
 
-1. Open a windows explorer window (Win+E)
+1. Open the Run command window (Win+R)
 
-2. Search for 'run' in the system search, open the program, type `%LOCALAPPDATA%Low/Strange Loop Games/Eco` into it and press enter
+2. Type `%LOCALAPPDATA%Low/Strange Loop Games/Eco` into it and press enter
 
 3. Drag "Player.log" and "Player-prev.log" into the issue text box to upload to github
 
