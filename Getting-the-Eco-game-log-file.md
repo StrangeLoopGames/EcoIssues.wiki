@@ -3,9 +3,9 @@
 
 1. Open the Run command window (Win+R)
 
-2. Type `%LOCALAPPDATA%Low/Strange Loop Games/Eco` into it and press enter
+2. Copy the following text into it then press enter: `%LOCALAPPDATA%Low/Strange Loop Games/Eco`
 
-3. Drag "Player.log" and "Player-prev.log" into the issue text box to upload to github
+4. Drag "Player.log" and "Player-prev.log" into the issue text box to upload to github
 
 # Linux
 * Log file is `~/.config/unity3d/Strange Loop Games/Eco/Player.log`
