@@ -36,4 +36,5 @@
 1. Right click the capture and select `Save`, and save it somewhere accessible
 1. Compress the capture
 1. Upload the zipped capture to an online cloud storage like Google Drive or Microsoft OneDrive, and send the link to the developer investigating the issue, or email the link to support@strangeloopgames.com
+1. Close RenderDoc, and if you ran with Steam close Steam fully again.
 
